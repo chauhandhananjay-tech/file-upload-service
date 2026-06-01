@@ -1,6 +1,6 @@
 const express = require("express");
 const multer = require("multer");
-const fs = require("fs"); 
+const fs = require("fs");
 const app = express();
 
 // 2. Yeh code check karega, agar 'upload' folder nahi hai toh khud bana dega
